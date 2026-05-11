@@ -2,7 +2,9 @@ Support for native Google Gemini can take many different routes, so here's a bri
 
 Gemini can be accessed via either AI Studio or Google Cloud. If you are a subscriber to certain Google One tiers, you get free Google Cloud credits which may be used in Google Cloud but not AI Studio. AI Studio, however, offers a low amount of free requests which work just fine with PlasmaLLM.
 
-Certain additional options in the Tools tab of the Settings menu become available when using Google Gemini:
+Google also offers two flavors of API: generateContent and Interactions. Interactions is new and in beta, see their blog post on the topic: https://blog.google/innovation-and-ai/technology/developers-tools/interactions-api/
+
+Certain additional options in the Tools tab of the Settings menu become available when using Google Gemini with the Interactions API:
 
 ### Enable Native Google Search Grounding
 
@@ -17,14 +19,14 @@ Google Gemini provides server-side Python code execution. Checkmark this to allo
 1. Navigate to https://aistudio.google.com/
 2. Create a project (I recommend the project name "PlasmaLLM")
 3. Navigate to API Keys and create one for your project
-4. Open the PlasmaLLM settings menu, choose the Google Gemini adapter, then the Interactions API. Paste your API key into the API key box
+4. Open the PlasmaLLM settings menu, choose the Google Gemini adapter, then either the generateContent API or the Interactions API. Paste your API key into the API key box
 5. Apply your changes and use PlasmaLLM!
 
 # Google Cloud Agent Platform (Formerly Vertex AI)
 
-**NOTE**: For using the Interactions API, you must install `gcloud-cli` on your system to provide authentication. The old generateContent API will work with a key, but is being deprecated by Google on June 8, 2026.
+**NOTE**: For using the Interactions API with GCAP, you must install `gcloud-cli` on your system to provide authentication.
 
-**NOTE 2**: As of writing, limited models are available on Google Cloud Agent Platform with Interactions API. You should use either one or the other for now until Google sorts it out. You will see a message like `Error: Request failed (HTTP 400): Unsupported model interaction: gemini-3.1-flash-lite` if you try gcloud + Interactions.
+**NOTE 2**: As of writing, limited models are available on Google Cloud Agent Platform with Interactions API. You should use either one or the other for now until Google sorts it out. You will see a message like `Error: Request failed (HTTP 400): Unsupported model interaction: gemini-3.1-flash-lite` if you try gcloud + Interactions together.
 
 0. For using any free credits provided with a Google subscription, activate your credits at https://me.developers.google.com/benefits, create a billing account at https://console.cloud.google.com/. There is a Credits menu to the left, navigate there, find your credit, and apply it to the billing account.
 1. Navigate to https://console.cloud.google.com/agent-platform/overview and create a new project
