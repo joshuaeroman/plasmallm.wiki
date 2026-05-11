@@ -24,7 +24,7 @@ Google Gemini provides server-side Python code execution. Checkmark this to allo
 
 **NOTE**: For using the Interactions API, you must install `gcloud-cli` on your system to provide authentication. The old generateContent API will work with a key, but is being deprecated by Google on June 8, 2026.
 
-0. For using any free credits provided with a Google subscription, create a billing account at https://console.cloud.google.com/. There is a Credits menu to the left, navigate there, find your credit, and apply it to the billing account.
+0. For using any free credits provided with a Google subscription, activate your credits at https://me.developers.google.com/benefits, create a billing account at https://console.cloud.google.com/. There is a Credits menu to the left, navigate there, find your credit, and apply it to the billing account.
 1. Navigate to https://console.cloud.google.com/agent-platform/overview and create a new project
 2. Note the Project ID (different from the name you give it). Looks like `gen-lang-client-xxxxxxxxxx`
 3. Attach your billing account to the project
