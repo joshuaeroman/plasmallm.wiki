@@ -24,6 +24,8 @@ Google Gemini provides server-side Python code execution. Checkmark this to allo
 
 **NOTE**: For using the Interactions API, you must install `gcloud-cli` on your system to provide authentication. The old generateContent API will work with a key, but is being deprecated by Google on June 8, 2026.
 
+**NOTE 2**: As of writing, limited models are available on Google Cloud Agent Platform with Interactions API. You should use either one or the other for now until Google sorts it out. You will see a message like `Error: Request failed (HTTP 400): Unsupported model interaction: gemini-3.1-flash-lite` if you try gcloud + Interactions.
+
 0. For using any free credits provided with a Google subscription, activate your credits at https://me.developers.google.com/benefits, create a billing account at https://console.cloud.google.com/. There is a Credits menu to the left, navigate there, find your credit, and apply it to the billing account.
 1. Navigate to https://console.cloud.google.com/agent-platform/overview and create a new project
 2. Note the Project ID (different from the name you give it). Looks like `gen-lang-client-xxxxxxxxxx`
