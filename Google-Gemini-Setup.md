@@ -2,6 +2,16 @@ Support for native Google Gemini can take many different routes, so here's a bri
 
 Gemini can be accessed via either AI Studio or Google Cloud. If you are a subscriber to certain Google One tiers, you get free Google Cloud credits which may be used in Google Cloud but not AI Studio. AI Studio, however, offers a low amount of free requests which work just fine with PlasmaLLM.
 
+Certain additional options in the Tools tab of the Settings menu become available when using Google Gemini:
+
+### Enable Native Google Search Grounding
+
+Google Gemini provides server-side search capability. Checkmark this to use the native functionality instead of PlasmaLLM's search tool.
+
+### Enable Native Python Code Execution
+
+Google Gemini provides server-side Python code execution. Checkmark this to allow Gemini to run certain code in Gemini's sandbox rather than on your machine. Code executed on the sandbox is at the will of Gemini, which will not ask you to run it, but it's also not able to interact with your system.
+
 # AI Studio Setup
 
 1. Navigate to https://aistudio.google.com/
