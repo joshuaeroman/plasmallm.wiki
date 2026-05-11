@@ -15,7 +15,7 @@ Google Gemini provides server-side Python code execution. Checkmark this to allo
 # AI Studio Setup
 
 1. Navigate to https://aistudio.google.com/
-2. Create a project (I recommend the project name "PlasmaLLM"
+2. Create a project (I recommend the project name "PlasmaLLM")
 3. Navigate to API Keys and create one for your project
 4. Open the PlasmaLLM settings menu, choose the Google Gemini adapter, then the Interactions API. Paste your API key into the API key box
 5. Apply your changes and use PlasmaLLM!
